@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-10 12:36:24.945686",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "resolution_title",
+  "resolution_date",
+  "resolution_number",
+  "resolution_details",
+  "category",
+  "keywords",
+  "attachment"
+ ],
+ "fields": [
+  {
+   "description": "Short descriptive title for the resolution.",
+   "fieldname": "resolution_title",
+   "fieldtype": "Data",
+   "label": "Resolution Title"
+  },
+  {
+   "description": "Date the resolution was passed",
+   "fieldname": "resolution_date",
+   "fieldtype": "Date",
+   "label": "Resolution Date"
+  },
+  {
+   "description": "Unique ID or number for each resolution.",
+   "fieldname": "resolution_number",
+   "fieldtype": "Data",
+   "label": "olution Number / Reference"
+  },
+  {
+   "description": "Full text of the resolution; this is searchable by keywords.",
+   "fieldname": "resolution_details",
+   "fieldtype": "Long Text",
+   "label": "Resolution Details / Description"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category / Type",
+   "options": "Financial\nHR\nOperations\nCompliance\nOther"
+  },
+  {
+   "description": "Keywords to make searching easier (e.g., \u201cSalary Review\u201d).",
+   "fieldname": "keywords",
+   "fieldtype": "Data",
+   "label": "Keywords / Tags"
+  },
+  {
+   "description": "Upload scanned or PDF copies of the official resolution.",
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-12 12:34:20.094822",
+ "modified_by": "Administrator",
+ "module": "Minutes & Resolutions Management",
+ "name": "Searchable Resolutions",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-10 12:34:06.061189",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "director_name",
+  "skills",
+  "proficiency_level",
+  "term_start_date",
+  "term_endexpiry_date",
+  "notesremarks"
+ ],
+ "fields": [
+  {
+   "description": "The board member being tracked.",
+   "fieldname": "director_name",
+   "fieldtype": "Link",
+   "label": "Director Name",
+   "options": "User"
+  },
+  {
+   "description": "he specific skill or area of expertise (e.g., Finance, Marketing, Legal).",
+   "fieldname": "skills",
+   "fieldtype": "Data",
+   "label": "Skill / Expertise"
+  },
+  {
+   "fieldname": "proficiency_level",
+   "fieldtype": "Select",
+   "label": "Proficiency Level",
+   "options": "Beginner\nIntermediate\nAdvanced\nExpert"
+  },
+  {
+   "description": "Date the director\u2019s term started.",
+   "fieldname": "term_start_date",
+   "fieldtype": "Date",
+   "label": "Term Start Date"
+  },
+  {
+   "description": "Date the director\u2019s term ends. Useful for alerts or succession planning.",
+   "fieldname": "term_endexpiry_date",
+   "fieldtype": "Date",
+   "label": "Term End / Expiry Date"
+  },
+  {
+   "description": "Any additional context about the skill or role of the director.",
+   "fieldname": "notesremarks",
+   "fieldtype": "Text",
+   "label": "Notes / Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-12 12:16:26.859153",
+ "modified_by": "Administrator",
+ "module": "Board Evaluations",
+ "name": "Skills Matrix",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-10 12:33:40.941501",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "evaluation_year",
+  "board_member_being_evaluated",
+  "evaluator",
+  "evaluator_type",
+  "total_score",
+  "overall_remarks",
+  "status"
+ ],
+ "fields": [
+  {
+   "description": "Year of the evaluation.",
+   "fieldname": "evaluation_year",
+   "fieldtype": "Select",
+   "label": "Evaluation Year"
+  },
+  {
+   "description": "Person receiving the evaluation.",
+   "fieldname": "board_member_being_evaluated",
+   "fieldtype": "Link",
+   "label": "Board Member Being Evaluated",
+   "options": "User"
+  },
+  {
+   "description": "Person giving the evaluation.",
+   "fieldname": "evaluator",
+   "fieldtype": "Data",
+   "label": "Evaluator"
+  },
+  {
+   "fieldname": "evaluator_type",
+   "fieldtype": "Select",
+   "label": "Evaluator Type",
+   "options": "Peer Review\nChairman's Review"
+  },
+  {
+   "description": "Automatically calculated sum or average of all scores.",
+   "fieldname": "total_score",
+   "fieldtype": "Float",
+   "label": "Total Score"
+  },
+  {
+   "description": "Free-text remarks based on the evaluation.",
+   "fieldname": "overall_remarks",
+   "fieldtype": "Text",
+   "label": "Overall Remarks"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "pending\ncompleted\nreviewed"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-12 12:08:06.311163",
+ "modified_by": "Administrator",
+ "module": "Board Evaluations",
+ "name": "Performance Tools",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-10 12:35:40.339968",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "action_item",
+  "assinged_to",
+  "deadline",
+  "status",
+  "notescomments"
+ ],
+ "fields": [
+  {
+   "description": "extracted from minutes",
+   "fieldname": "action_item",
+   "fieldtype": "Data",
+   "label": "Action Item"
+  },
+  {
+   "fieldname": "assinged_to",
+   "fieldtype": "Link",
+   "label": "Assinged To",
+   "options": "User"
+  },
+  {
+   "description": "Due date for completing the action.",
+   "fieldname": "deadline",
+   "fieldtype": "Date",
+   "label": "Deadline"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nIn progress\nCompleted\nOverdue"
+  },
+  {
+   "fieldname": "notescomments",
+   "fieldtype": "Text",
+   "label": "Notes/Comments"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-12 11:18:12.409525",
+ "modified_by": "Administrator",
+ "module": "Minutes & Resolutions Management",
+ "name": "Action Tracking",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

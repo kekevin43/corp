@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-10 12:30:53.330649",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employeedirector",
+  "meeting_date",
+  "meeting_title",
+  "casematter_involved",
+  "department",
+  "type_of_conflict",
+  "description",
+  "action_takenmigration",
+  "verified_by",
+  "status",
+  "attachments"
+ ],
+ "fields": [
+  {
+   "fieldname": "employeedirector",
+   "fieldtype": "Link",
+   "label": "Employee / Director",
+   "options": "User"
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Date",
+   "label": "Meeting Date",
+   "options": "Required"
+  },
+  {
+   "fieldname": "meeting_title",
+   "fieldtype": "Data",
+   "label": "Meeting Title",
+   "options": "Optional, e.g., Board Meeting Feb 2026"
+  },
+  {
+   "fieldname": "casematter_involved",
+   "fieldtype": "Link",
+   "label": "Case / Matter Involved",
+   "options": "case tracking"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "options": "Auto-fill from Employee if needed"
+  },
+  {
+   "fieldname": "type_of_conflict",
+   "fieldtype": "Select",
+   "label": "Type of Conflict",
+   "options": "Financial\nPersonal\nFamily\nOther"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description",
+   "options": "Explain the nature of conflict"
+  },
+  {
+   "fieldname": "action_takenmigration",
+   "fieldtype": "Text Editor",
+   "label": "Action Taken / Mitigation",
+   "options": "Optional"
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Link",
+   "label": "Verified By",
+   "options": "User"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nVerified\nClosed"
+  },
+  {
+   "fieldname": "attachments",
+   "fieldtype": "Attach",
+   "label": "Attachments",
+   "options": "Upload supporting documents"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-11 13:24:01.334444",
+ "modified_by": "Administrator",
+ "module": "Governance & Compliance(Mwongozo)",
+ "name": "Conflict of Interest Register",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

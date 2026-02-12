@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-12 12:38:57.446379",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "contract_title",
+  "contract_type",
+  "signed_document",
+  "parties_involved",
+  "effective_date",
+  "expiry_date",
+  "responsible_person",
+  "keyword",
+  "status"
+ ],
+ "fields": [
+  {
+   "description": "Short descriptive title of the contract.",
+   "fieldname": "contract_title",
+   "fieldtype": "Data",
+   "label": "Contract Title"
+  },
+  {
+   "description": "Type of contract for easy filtering.",
+   "fieldname": "contract_type",
+   "fieldtype": "Select",
+   "label": "Contract Type",
+   "options": "Lease\nMOU\nEmployement\nService Agreement\nOther"
+  },
+  {
+   "description": "Upload the signed contract file (PDF, Word, etc.).",
+   "fieldname": "signed_document",
+   "fieldtype": "Attach",
+   "label": "Signed Document"
+  },
+  {
+   "description": "Names of the organizations or individuals involved.",
+   "fieldname": "parties_involved",
+   "fieldtype": "Data",
+   "label": "Parties Involved"
+  },
+  {
+   "description": "Date the contract became effective.",
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date"
+  },
+  {
+   "description": "When the contract expires, if applicable.",
+   "fieldname": "expiry_date",
+   "fieldtype": "Data",
+   "label": "Expiry Date"
+  },
+  {
+   "description": "Person managing the contract.",
+   "fieldname": "responsible_person",
+   "fieldtype": "Link",
+   "label": "Responsible Person / Owner",
+   "options": "User"
+  },
+  {
+   "description": "For searchable keywords (e.g., \u201cRent\u201d, \u201cEmployment\u201d, \u201cLease Termination\u201d).",
+   "fieldname": "keyword",
+   "fieldtype": "Data",
+   "label": "Keywords / Tags"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nExpired\nTerminated\nRenewed"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-12 13:14:17.812402",
+ "modified_by": "Administrator",
+ "module": "Contract Lifecycle Management",
+ "name": "Repository",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
