@@ -39,3 +39,4 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 
 mit
 # corp_secretary
+# corp_secretary
